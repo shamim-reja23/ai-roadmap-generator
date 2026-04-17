@@ -1,5 +1,5 @@
 export const generateRoadmap = (goal) => {
-    const g = g.LowerCase();
+    const g = goal.toLowerCase();
 
     if(g.includes("react")){
         return [

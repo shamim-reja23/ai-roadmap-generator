@@ -19,4 +19,4 @@ const roadmapSchema = new mongoose.Schema({
     }
 });
 
-const Roadmap = mongoose.model('Roadmap', roadmapSchema);
+export const Roadmap = mongoose.model('Roadmap', roadmapSchema);
