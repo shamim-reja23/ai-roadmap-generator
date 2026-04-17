@@ -2,11 +2,9 @@ import { Roadmap } from "../models/roadmap.model.js";
 import { generateRoadmap } from "../utils/ai.js";
 
 export const createRoadmap = async (req, res) => {
-    console.log("Request hit");
     try {
         const { goal } = req.body;
-        console.log("Goal:", goal);
-        
+
         if(!goal){
             return res.status(400).json({
                 success: false,
